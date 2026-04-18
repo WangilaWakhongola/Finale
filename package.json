@@ -1,0 +1,46 @@
+{
+  "name": "gps-attendance-app",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest --watchAll=false"
+  },
+  "dependencies": {
+    "expo": "~52.0.0",
+    "expo-router": "~4.0.0",
+    "expo-location": "~18.0.0",
+    "expo-local-authentication": "~15.0.0",
+    "expo-secure-store": "~14.0.0",
+    "expo-device": "~7.0.0",
+    "expo-crypto": "~13.0.0",
+    "expo-status-bar": "~2.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "react-native-url-polyfill": "^2.0.0",
+    "react-native-web": "~0.19.13",
+    "react-dom": "18.3.1",
+    "@expo/metro-runtime": "~4.0.0",
+    "react-native-svg": "~15.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@types/react": "~18.3.0",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "jest-expo": "~52.0.0",
+    "@testing-library/react-native": "^12.4.0",
+    "fast-check": "^3.19.0",
+    "@types/jest": "^29.5.0"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "transformIgnorePatterns": [
+      "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@unimodules/.*|unimodules|sentry-expo|native-base|react-native-svg)"
+    ]
+  }
+}
