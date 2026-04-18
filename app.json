@@ -1,17 +1,25 @@
-﻿{
+{
   "expo": {
     "name": "AttendU",
     "slug": "gps-attendance-app",
     "version": "1.0.0",
     "scheme": "gpsattendance",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1A3A5C"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
     },
     "ios": {
       "bundleIdentifier": "com.attendum.gpsattendance",
@@ -31,7 +39,11 @@
         "ACCESS_FINE_LOCATION",
         "ACCESS_COARSE_LOCATION",
         "USE_BIOMETRIC",
-        "USE_FINGERPRINT"
+        "USE_FINGERPRINT",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
       ]
     },
     "plugins": [
@@ -42,7 +54,16 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "supabaseUrl": "https://ediirjuixuooucssritq.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVkaWlyanVpeHVvb3Vjc3NyaXRxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYyNzEyNjEsImV4cCI6MjA5MTg0NzI2MX0.gQCezAMTgtxIDTr4OdpeQSwLu2dyguqfXqz225sPjZc",
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "fc9b5e03-97c6-4c39-9c5e-dba9ea8ef492"
+      }
     }
   }
 }
-
